@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This repository demonstrates a production-ready pattern for binding a **Microsoft SQL Server** database to the **Syncfusion Blazor Pivot Table** using the **URL Adaptor**. The sample application fetches order records stored in a SQL Server table, exposes them through a RESTful ASP.NET Core Web API controller, and binds the result to the Pivot Table on the client through `SfDataManager` configured with `Adaptors.UrlAdaptor`.
+This repository demonstrates a production-ready pattern for binding a **Microsoft SQL Server** database to the **Syncfusion [Blazor Pivot Table](https://www.syncfusion.com/blazor-components/blazor-pivot-table)** using the **URL Adaptor**. The sample application fetches order records stored in a SQL Server table, exposes them through a RESTful ASP.NET Core Web API controller, and binds the result to the Pivot Table on the client through `SfDataManager` configured with `Adaptors.UrlAdaptor`.
 
 The implementation shows a clean remote data binding architecture where the Pivot Table never talks to SQL Server directly. Instead, every data operation (read, insert, update, delete) flows through HTTP endpoints handled by the `OrderController`, which in turn executes queries against SQL Server using **Dapper** together with the **Microsoft.Data.SqlClient** provider.
 
@@ -363,4 +363,13 @@ If CSS or scripts fail to load, check the browser developer tools (F12) for 404 
 
 ## Full Documentation
 
-For detailed, step-by-step instructions including complete code examples, controller implementations, connection string configuration, CRUD operations, and advanced SQL Server integration scenarios, refer to the Syncfusion Blazor Pivot Table documentation.
+For detailed, step-by-step instructions including complete code examples, controller implementations, connection string configuration, CRUD operations, and advanced SQL Server integration scenarios, refer to the Syncfusion Blazor Pivot Table documentation: https://help.syncfusion.com/grid-sdk/blazor/pivot-table/connecting-to-orm/dapper
+
+## Support and Feedback
+
+- For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
+- To report an issue specific to this sample, open a GitHub issue in this repository.
+
+## License
+
+This is a Syncfusion sample project provided to demonstrate product usage. Review the [Syncfusion license terms](https://www.syncfusion.com/sales/pricing?category=ui-components) before using Syncfusion components in your own applications.
